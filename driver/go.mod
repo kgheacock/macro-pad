@@ -12,5 +12,5 @@ require (
 require (
 	github.com/creack/goselect v0.1.2 // indirect
 	golang.org/x/sys v0.19.0 // indirect
-	golang.org/x/text v0.37.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
